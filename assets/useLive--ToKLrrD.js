@@ -1,0 +1,1 @@
+import{a as s}from"./query-D5jlsMoA.js";function o(){const r=s.useRef(null);return s.useEffect(()=>{const e=r.current;if(!e||!("IntersectionObserver"in window))return;const t=new IntersectionObserver(n=>e.classList.toggle("b-live",n[n.length-1].isIntersecting));return t.observe(e),()=>t.disconnect()},[]),r}export{o as u};

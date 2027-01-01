@@ -1,0 +1,2 @@
+{ "id": "/admin-app/", "name": "Дудка Управление", "short_name": "Управление", "lang": "ru", "start_url": "/admin-app/", "scope": "/", "display": "standalone", "orientation": "portrait", "background_color": "#07070c", "theme_color": "#07070c",
+  "icons": [{ "src": "/admin-app/icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "/admin-app/icon-512.png", "sizes": "512x512", "type": "image/png" }] }
